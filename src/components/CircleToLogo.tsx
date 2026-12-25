@@ -118,7 +118,7 @@ export default function CircleToLogoThenTextMoveTop() {
           height="9vmin"
           preserveAspectRatio="xMidYMid meet"
         >
-          <path d={d} fill="#000" />
+          <path d={d} fill="currentColor" />
         </motion.svg>
 
         <motion.div
@@ -129,7 +129,6 @@ export default function CircleToLogoThenTextMoveTop() {
             lineHeight: 1,
             fontWeight: 600,
             letterSpacing: "0.06em",
-            color: "#000",
             userSelect: "none",
             willChange: "opacity",
           }}
