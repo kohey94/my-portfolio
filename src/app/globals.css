@@ -2,29 +2,33 @@
 
 :root {
   --background: #fafafa;
-  --foreground: #0a0a0a;
-  --muted: rgba(10, 10, 10, 0.38);
-  --hairline: rgba(10, 10, 10, 0.22);
-  --sheen: rgba(255, 255, 255, 0.52);
-  --spotlight: rgba(0, 0, 0, 0.032);
+  --foreground: #161214;
+  --accent: #e11d48;
+  --muted: rgba(22, 18, 20, 0.36);
+  --hairline: rgba(225, 29, 72, 0.32);
+  --sheen: rgba(255, 255, 255, 0.46);
+  --spotlight: rgba(225, 29, 72, 0.045);
+  --aura: rgba(225, 29, 72, 0.12);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-accent: var(--accent);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
-  --font-display: var(--font-sora);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
     --background: #08080a;
-    --foreground: #f4f4f5;
-    --muted: rgba(244, 244, 245, 0.38);
-    --hairline: rgba(244, 244, 245, 0.24);
-    --sheen: rgba(8, 8, 10, 0.3);
-    --spotlight: rgba(255, 255, 255, 0.045);
+    --foreground: #f8f4f5;
+    --accent: #f43f5e;
+    --muted: rgba(248, 244, 245, 0.36);
+    --hairline: rgba(244, 63, 94, 0.4);
+    --sheen: rgba(255, 255, 255, 0.42);
+    --spotlight: rgba(244, 63, 94, 0.075);
+    --aura: rgba(225, 29, 72, 0.22);
   }
 }
 

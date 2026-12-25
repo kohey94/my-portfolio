@@ -1,21 +1,13 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<!-- Created with Inkscape (http://www.inkscape.org/) -->
-
-<svg
-   width="512"
-   height="512"
-   viewBox="0 0 512 512"
-   version="1.1"
-   id="svg1"
-   xmlns="http://www.w3.org/2000/svg"
-   xmlns:svg="http://www.w3.org/2000/svg">
-  <defs
-     id="defs1" />
-  <g
-     id="g5">
-    <path
-       id="rect4-1-2-2-6"
-       style="fill:#000000;stroke-width:0.95106"
-       d="M 0,0 128,128 0,256 256,512 H 512 L 256,256 512,0 H 256 Z" />
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="kh94-crimson" x1="12%" y1="10%" x2="88%" y2="90%">
+      <stop offset="0%" stop-color="#FB3B64" />
+      <stop offset="55%" stop-color="#E11D48" />
+      <stop offset="100%" stop-color="#9F1239" />
+    </linearGradient>
+  </defs>
+  <path
+    d="M 65,70 L 449.77,70 L 263.77,256 L 449.77,442 L 232.23,442 L 62.23,272 L 164.62,169.62 L 238.15,169.62 L 135.77,272 L 253.77,390 L 324.23,390 L 190.23,256 L 324.23,122 L 117,122 Z"
+    fill="url(#kh94-crimson)"
+  />
 </svg>
